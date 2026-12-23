@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuniorPlas | Tinacos y Biodigestores - Venta al Mayoreo</title>
+    <meta name="description" content="JuniorPlas: Tinacos Bicapa y Tricapa y Biodigestores de diferentes capacidades con 10 años de garantía. Solo Mayoreo para Constructoras, Ferreterías, A.C., Programas Sociales y de Gobierno. Distribución Nacional.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat & Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Configuración de Tailwind con colores institucionales -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#091a2d',
+                            800: '#0d253f', // Azul marino oscuro institucional
+                            700: '#16406b', // Azul medio institucional
+                            600: '#1e548a',
+                        },
+                        gold: {
+                            400: '#e5c358',
+                            500: '#d4af37', // Dorado institucional
+                            600: '#b59224',
+                        },
+                        water: {
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold': '0 10px 30px -5px rgba(212, 175, 55, 0.25)',
+                        'card': '0 20px 40px -15px rgba(13, 37, 63, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Patrón de fondo sutil geométrico */
+        .bg-hero-pattern {
+            background-color: #0d253f;
+            background-image: 
+                radial-gradient(circle at 85% 15%, rgba(22, 64, 107, 0.85) 0%, transparent 50%),
+                radial-gradient(circle at 15% 85%, rgba(14, 165, 233, 0.12) 0%, transparent 45%),
+                linear-gradient(135deg, #091a2d 0%, #0d253f 50%, #16406b 100%);
+        }
+
+        /* Animación de aparición suave al hacer scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Brillo dorado metálico */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f3dc8b 0%, #d4af37 50%, #b59224 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-badge-bg {
+            background: linear-gradient(135deg, #e5c358 0%, #d4af37 55%, #b59224 100%);
+        }
+
+        /* Animación flotante para el sello de garantía */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(2deg); }
+        }
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 antialiased selection:bg-gold-500 selection:text-navy-900">
+
+    <!-- ==================== BARRA SUPERIOR DE INFORMACIÓN ==================== -->
+    <div class="bg-navy-900 text-slate-200 text-xs sm:text-sm py-2.5 border-b border-navy-700/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-2 font-medium text-gold-400">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>Ventas y Distribución Nacional • <strong>SOLO MAYOREO</strong></span>
+            </div>
+            <div class="flex items-center gap-4 sm:gap-6">
+                <a href="tel:7472559227" class="flex items-center gap-1.5 hover:text-gold-400 transition-colors">
+                    <svg class="w-3.5 h-3.5 text-gold-500" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                    </svg>
+                    <span>747 255 9227</span>
+                </a>
+                <a href="mailto:tinacosjuniorplas@gmail.com" class="hidden md:flex items-center gap-1.5 hover:text-gold-400 transition-colors">
+                    <svg class="w-3.5 h-3.5 text-gold-500" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                    </svg>
+                    <span>tinacosjuniorplas@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVEGACIÓN PRINCIPAL ==================== -->
+    <header class="sticky top-0 z-40 bg-navy-800/95 backdrop-blur-md border-b border-gold-500/20 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logotipo JuniorPlas SVG + Texto -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-700 border border-gold-500/40 flex items-center justify-center p-1.5 shadow-inner group-hover:border-gold-400 transition-colors">
+                        <!-- Icono Vectorial Tinaco + Gota -->
+                        <svg viewBox="0 0 64 64" class="w-full h-full" fill="none">
+                            <!-- Gota de agua -->
+                            <path d="M38 6C38 6 52 22 52 32C52 39.732 45.732 46 38 46C30.268 46 24 39.732 24 32C24 22 38 6 38 6Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2.5"/>
+                            <!-- Silueta Tinaco -->
+                            <rect x="12" y="22" width="24" height="30" rx="5" fill="#0d253f" stroke="#ffffff" stroke-width="2.5"/>
+                            <path d="M16 22V18C16 16.8954 16.8954 16 18 16H30C31.1046 16 32 16.8954 32 18V22" stroke="#d4af37" stroke-width="2.5"/>
+                            <line x1="12" y1="31" x2="36" y2="31" stroke="#38bdf8" stroke-width="2"/>
+                            <line x1="12" y1="42" x2="36" y2="42" stroke="#38bdf8" stroke-width="2"/>
+                            <!-- Ola inferior -->
+                            <path d="M8 55C16 51 24 59 34 55C44 51 50 56 56 54" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-heading font-extrabold text-2xl sm:text-3xl tracking-tight leading-none">
+                            <span class="text-white">Junior</span><span class="text-gold-500">Plas</span>
+                        </div>
+                        <p class="text-[10px] sm:text-xs font-heading font-semibold tracking-widest text-slate-300 uppercase mt-0.5">
+                            Tinacos y Biodigestores
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Menú Desktop -->
+                <nav class="hidden lg:flex items-center gap-8 font-heading text-sm font-semibold text-slate-200">
+                    <a href="#inicio" class="hover:text-gold-400 transition-colors">Inicio</a>
+                    <a href="#productos" class="hover:text-gold-400 transition-colors">Productos</a>
+                    <a href="#mayoreo" class="hover:text-gold-400 transition-colors flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+                        Solo Mayoreo
+                    </a>
+                    <a href="#cotizar" class="hover:text-gold-400 transition-colors">Cotización Rápida</a>
+                </nav>
+
+                <!-- Botón CTA Header + Hamburguesa Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="#cotizar" class="hidden sm:inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-heading font-bold text-sm px-5 py-2.5 rounded-xl shadow-gold transition-all transform hover:-translate-y-0.5">
+                        <span>Cotizar Mayoreo</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        </svg>
+                    </a>
+
+                    <!-- Botón Menú Móvil -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-xl bg-navy-700 text-white hover:text-gold-400 border border-navy-600 focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-navy-700 px-4 pt-3 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-heading font-semibold text-white hover:bg-navy-800 hover:text-gold-400">Inicio</a>
+            <a href="#productos" class="mobile-link block px-4 py-3 rounded-xl text-base font-heading font-semibold text-white hover:bg-navy-800 hover:text-gold-400">Tinacos y Biodigestores</a>
+            <a href="#mayoreo" class="mobile-link block px-4 py-3 rounded-xl text-base font-heading font-semibold text-gold-400 bg-navy-800/70">Solo Mayoreo (Precios Especiales)</a>
+            <a href="#cotizar" class="mobile-link block px-4 py-3 rounded-xl text-base font-heading font-semibold text-white hover:bg-navy-800 hover:text-gold-400">Solicitar Cotización</a>
+            <div class="pt-3 px-2">
+                <a href="https://wa.me/527472559227?text=Hola%20JuniorPlas,%20me%20interesa%20cotizar%20Tinacos%20o%20Biodigestores%20al%20Mayoreo." target="_blank" rel="noopener" class="w-full flex items-center justify-center gap-2 bg-gold-500 text-navy-900 font-heading font-bold py-3.5 rounded-xl shadow-lg">
+                    <span>WhatsApp Directo: 747 255 9227</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== SECCIÓN 1: HERO / ENCABEZADO ==================== -->
+    <section id="inicio" class="relative bg-hero-pattern text-white overflow-hidden py-16 sm:py-24 lg:py-28">
+        <!-- Líneas decorativas doradas inspiradas en la tarjeta de presentación -->
+        <div class="absolute top-0 right-0 w-72 h-72 sm:w-96 sm:h-96 pointer-events-none opacity-30">
+            <svg viewBox="0 0 400 400" fill="none" class="w-full h-full">
+                <path d="M120 -20 L420 280" stroke="#d4af37" stroke-width="3"/>
+                <path d="M180 -20 L420 220" stroke="#16406b" stroke-width="24"/>
+                <line x1="330" y1="140" x2="380" y2="190" stroke="#38bdf8" stroke-width="2"/>
+                <line x1="330" y1="160" x2="380" y2="210" stroke="#38bdf8" stroke-width="2"/>
+                <line x1="330" y1="180" x2="380" y2="230" stroke="#38bdf8" stroke-width="2"/>
+            </svg>
+        </div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 pointer-events-none opacity-25">
+            <svg viewBox="0 0 300 300" fill="none" class="w-full h-full">
+                <path d="M-20 120 L180 320" stroke="#d4af37" stroke-width="3"/>
+                <path d="M-20 60 L240 320" stroke="#16406b" stroke-width="20"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Propuesta de Valor -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-700/80 border border-gold-500/50 text-gold-400 font-heading font-bold text-xs sm:text-sm tracking-wider uppercase mb-6 shadow-md">
+                        <span class="w-2 h-2 rounded-full bg-gold-500 animate-ping"></span>
+                        <span>Ventas y Distribución Nacional</span>
+                    </div>
+
+                    <h1 class="font-heading font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight mb-4">
+                        <span class="text-white">Junior</span><span class="gold-gradient-text">Plas</span>
+                        <span class="block text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-100 mt-2">
+                            Tinacos y Biodigestores
+                        </span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-slate-200 font-medium max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Soluciones de almacenamiento y saneamiento hidráulico de alta resistencia. 
+                        <span class="text-gold-400 font-semibold">Diferentes capacidades • Bicapa y Tricapa</span> con respaldo de <span class="underline decoration-gold-500 decoration-2 underline-offset-4 font-semibold text-white">10 Años de Garantía</span>.
+                    </p>
+
+                    <!-- Botones CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#cotizar" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-navy-900 font-heading font-extrabold text-base px-8 py-4 rounded-2xl shadow-gold transition-all transform hover:-translate-y-1">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                            <span>Cotizar Mayoreo</span>
+                        </a>
+                        <a href="#productos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-navy-700/80 hover:bg-navy-600 text-white border border-slate-400/30 hover:border-gold-400 font-heading font-bold text-base px-8 py-4 rounded-2xl transition-all">
+                            <span>Ver Productos</span>
+                            <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Indicadores rápidos -->
+                    <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-heading font-extrabold text-2xl sm:text-3xl text-gold-400">10 Años</p>
+                            <p class="text-xs sm:text-sm text-slate-300">De Garantía Escrita</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-extrabold text-2xl sm:text-3xl text-white">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Enfoque Mayoreo</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-extrabold text-2xl sm:text-3xl text-water-400">Nacional</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Envíos a Todo México</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Visual Institucional + Sello 10 Años -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative bg-navy-800/90 backdrop-blur-md border-2 border-gold-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                        
+                        <!-- Sello Dorado 10 Años de Garantía (Flotante) -->
+                        <div class="animate-float absolute -top-7 -right-4 sm:-right-6 w-24 h-24 sm:w-28 sm:h-28 rounded-full gold-badge-bg p-1.5 shadow-gold flex items-center justify-center z-20">
+                            <div class="w-full h-full rounded-full border-2 border-dashed border-navy-900 bg-navy-900 flex flex-col items-center justify-center text-center p-1">
+                                <span class="font-heading font-black text-2xl sm:text-3xl text-gold-400 leading-none">10</span>
+                                <span class="font-heading font-bold text-[9px] sm:text-[10px] text-white uppercase tracking-wider leading-tight mt-0.5">Años de<br>Garantía</span>
+                            </div>
+                        </div>
+
+                        <!-- Ilustración Vectorial Técnica de Tinaco y Biodigestor -->
+                        <div class="bg-navy-900/80 rounded-2xl p-6 border border-navy-600/60 mb-6 flex items-center justify-center">
+                            <svg viewBox="0 0 340 190" class="w-full max-w-xs h-auto" fill="none">
+                                <!-- Resplandor agua -->
+                                <ellipse cx="170" cy="172" rx="140" ry="10" fill="#0ea5e9" fill-opacity="0.25"/>
+                                
+                                <!-- Tinaco Tricapa (Izquierda) -->
+                                <g transform="translate(35, 18)">
+                                    <rect x="28" y="0" width="44" height="12" rx="4" fill="#d4af37"/>
+                                    <path d="M15 22C15 15.3726 20.3726 10 27 10H73C79.6274 10 85 15.3726 85 22V132C85 138.627 79.6274 144 73 144H27C20.3726 144 15 138.627 15 132V22Z" fill="#16406b" stroke="#ffffff" stroke-width="2.5"/>
+                                    <!-- Costillas de refuerzo -->
+                                    <rect x="12" y="42" width="76" height="8" rx="4" fill="#0d253f" stroke="#38bdf8" stroke-width="1.5"/>
+                                    <rect x="12" y="82" width="76" height="8" rx="4" fill="#0d253f" stroke="#38bdf8" stroke-width="1.5"/>
+                                    <rect x="12" y="116" width="76" height="8" rx="4" fill="#0d253f" stroke="#38bdf8" stroke-width="1.5"/>
+                                    <!-- Etiqueta Capacidad -->
+                                    <rect x="30" y="57" width="40" height="18" rx="4" fill="#d4af37"/>
+                                    <text x="50" y="69" text-anchor="middle" fill="#091a2d" font-family="Montserrat" font-weight="800" font-size="9">TRICAPA</text>
+                                </g>
+
+                                <!-- Biodigestor Autolimpiable (Derecha) -->
+                                <g transform="translate(175, 24)">
+                                    <rect x="34" y="0" width="42" height="10" rx="3" fill="#d4af37"/>
+                                    <path d="M22 24C22 15.1634 29.1634 8 38 8H72C80.8366 8 88 15.1634 88 24V96L74 136H36L22 96V24Z" fill="#0d253f" stroke="#38bdf8" stroke-width="2.5"/>
+                                    <!-- Tubos entrada/salida -->
+                                    <rect x="6" y="34" width="16" height="10" rx="2" fill="#94a3b8"/>
+                                    <rect x="88" y="42" width="16" height="10" rx="2" fill="#94a3b8"/>
+                                    <rect x="82" y="106" width="18" height="9" rx="2" fill="#d4af37"/>
+                                    <!-- Refuerzos -->
+                                    <line x1="22" y1="58" x2="88" y2="58" stroke="#ffffff" stroke-width="2" stroke-opacity="0.7"/>
+                                    <line x1="22" y1="88" x2="88" y2="88" stroke="#ffffff" stroke-width="2" stroke-opacity="0.7"/>
+                                    <text x="55" y="76" text-anchor="middle" fill="#e5c358" font-family="Montserrat" font-weight="700" font-size="8">BIODIGESTOR</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <!-- Etiqueta Solo Mayoreo dentro de la tarjeta -->
+                        <div class="text-center">
+                            <span class="inline-block bg-white text-navy-900 font-heading font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-lg border-2 border-gold-500 uppercase tracking-wider mb-3">
+                                Solo Mayoreo • Precios Especiales
+                            </span>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Abastecimiento directo para <strong class="text-white">Constructoras, Ferreterías, A.C., Programas Sociales y de Gobierno</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN 2: CATÁLOGO DE PRODUCTOS ==================== -->
+    <section id="productos" class="py-20 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-gold-600 font-heading font-bold text-xs sm:text-sm uppercase tracking-widest">Línea Hidráulica y Saneamiento</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800 mt-2 mb-4">
+                    Nuestros Productos de Alta Resistencia
+                </h2>
+                <div class="w-24 h-1.5 bg-gold-500 mx-auto rounded-full mb-5"></div>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Fabricados con polietileno de alta densidad 100% virgen, diseñados para máxima durabilidad en obra pública, desarrollos habitacionales y distribución ferretera.
+                </p>
+            </div>
+
+            <!-- Grid de 2 Tarjetas Principales: Tinacos y Biodigestores -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                
+                <!-- TARJETA 1: TINACOS BICAPA Y TRICAPA -->
+                <div class="reveal bg-white rounded-3xl shadow-card border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:border-gold-500/60 transition-all duration-300 group">
+                    <div>
+                        <!-- Cabecera visual de tarjeta -->
+                        <div class="bg-navy-800 p-6 sm:p-8 text-white relative overflow-hidden">
+                            <div class="absolute right-4 top-4 bg-gold-500 text-navy-900 font-heading font-extrabold text-xs px-3 py-1 rounded-full">
+                                10 Años de Garantía
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-14 h-14 rounded-2xl bg-navy-700 border border-gold-500/40 flex items-center justify-center shrink-0">
+                                    <svg class="w-8 h-8 text-water-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="text-gold-400 font-heading font-bold text-xs uppercase tracking-wider">Almacenamiento de Agua</span>
+                                    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-white">Tinacos Bicapa y Tricapa</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cuerpo de tarjeta -->
+                        <div class="p-6 sm:p-8">
+                            <p class="text-slate-600 mb-6 leading-relaxed">
+                                Equipados con tecnología multicapa que impide el paso de rayos solares, evitando la fotosíntesis y conservando el agua limpia, fresca y libre de bacterias.
+                            </p>
+
+                            <!-- Diferencia Bicapa vs Tricapa -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                                    <h4 class="font-heading font-bold text-navy-800 text-sm flex items-center gap-2 mb-1">
+                                        <span class="w-2.5 h-2.5 rounded-full bg-navy-700"></span>
+                                        Sistema Bicapa
+                                    </h4>
+                                    <p class="text-xs text-slate-600">Capa exterior negra con filtro UV + capa interior blanca lisa antibacteriana de fácil limpieza.</p>
+                                </div>
+                                <div class="bg-navy-800/5 p-4 rounded-2xl border border-gold-500/40">
+                                    <h4 class="font-heading font-bold text-navy-800 text-sm flex items-center gap-2 mb-1">
+                                        <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                                        Sistema Tricapa
+                                    </h4>
+                                    <p class="text-xs text-slate-600">Exterior protector UV, capa intermedia espumada aislante térmico/estructural e interior blanco grado alimenticio.</p>
+                                </div>
+                            </div>
+
+                            <!-- Capacidades Disponibles -->
+                            <div class="mb-6">
+                                <p class="font-heading font-bold text-xs uppercase tracking-wider text-navy-700 mb-3">
+                                    Diferentes Capacidades Disponibles:
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-800 text-white font-heading font-bold text-xs">450 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-800 text-white font-heading font-bold text-xs">600 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-800 text-white font-heading font-bold text-xs">750 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-800 text-white font-heading font-bold text-xs">1,100 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-800 text-white font-heading font-bold text-xs">2,500 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-500/20 text-navy-900 border border-gold-500 font-heading font-bold text-xs">+ Capacidades Especiales</span>
+                                </div>
+                            </div>
+
+                            <!-- Lista de beneficios técnicos -->
+                            <ul class="space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span>Tapa roscada de cierre hermético contra impurezas</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span>Protección UV para exposición continua a la intemperie</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span><strong>10 Años de Garantía</strong> contra defectos de fabricación</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Pie de tarjeta con CTA -->
+                    <div class="px-6 sm:px-8 pb-6 sm:pb-8">
+                        <a href="#cotizar" onclick="seleccionarProducto('Tinacos Bicapa y Tricapa')" class="w-full inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-white font-heading font-bold text-sm py-3.5 px-6 rounded-xl transition-colors group-hover:bg-gold-500 group-hover:text-navy-900">
+                            <span>Cotizar Tinacos por Mayoreo</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2: BIODIGESTORES AUTOLIMPIABLES -->
+                <div class="reveal bg-white rounded-3xl shadow-card border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:border-gold-500/60 transition-all duration-300 group">
+                    <div>
+                        <!-- Cabecera visual de tarjeta -->
+                        <div class="bg-navy-700 p-6 sm:p-8 text-white relative overflow-hidden">
+                            <div class="absolute right-4 top-4 bg-gold-500 text-navy-900 font-heading font-extrabold text-xs px-3 py-1 rounded-full">
+                                10 Años de Garantía
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-14 h-14 rounded-2xl bg-navy-800 border border-gold-500/40 flex items-center justify-center shrink-0">
+                                    <svg class="w-8 h-8 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="text-gold-400 font-heading font-bold text-xs uppercase tracking-wider">Saneamiento Ecológico</span>
+                                    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-white">Biodigestores Autolimpiables</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cuerpo de tarjeta -->
+                        <div class="p-6 sm:p-8">
+                            <p class="text-slate-600 mb-6 leading-relaxed">
+                                Sistema primario de tratamiento de aguas residuales domésticas. Sustituye eficazmente a las fosas sépticas tradicionales evitando la contaminación de mantos freáticos.
+                            </p>
+
+                            <!-- Aplicaciones ideales -->
+                            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 mb-6">
+                                <h4 class="font-heading font-bold text-navy-800 text-sm mb-1.5">
+                                    Ideal para Obra Pública y Zonas sin Drenaje:
+                                </h4>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Diseñado para viviendas rurales, fraccionamientos, escuelas, centros comunitarios y proyectos de infraestructura social y gubernamental.
+                                </p>
+                            </div>
+
+                            <!-- Capacidades Disponibles -->
+                            <div class="mb-6">
+                                <p class="font-heading font-bold text-xs uppercase tracking-wider text-navy-700 mb-3">
+                                    Diferentes Capacidades Disponibles:
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-700 text-white font-heading font-bold text-xs">600 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-700 text-white font-heading font-bold text-xs">1,300 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-700 text-white font-heading font-bold text-xs">3,000 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-navy-700 text-white font-heading font-bold text-xs">5,000 L</span>
+                                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-500/20 text-navy-900 border border-gold-500 font-heading font-bold text-xs">Proyectos Especiales</span>
+                                </div>
+                            </div>
+
+                            <!-- Lista de beneficios técnicos -->
+                            <ul class="space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span>Sistema autolimpiable: purga de lodos sin equipo especial</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span>100% hermético, ligero y de rápida instalación subterránea</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <svg class="w-5 h-5 text-gold-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    <span><strong>10 Años de Garantía</strong> y cumplimiento normativo</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Pie de tarjeta con CTA -->
+                    <div class="px-6 sm:px-8 pb-6 sm:pb-8">
+                        <a href="#cotizar" onclick="seleccionarProducto('Biodigestores')" class="w-full inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-white font-heading font-bold text-sm py-3.5 px-6 rounded-xl transition-colors group-hover:bg-gold-500 group-hover:text-navy-900">
+                            <span>Cotizar Biodigestores por Mayoreo</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN 3: SOLO MAYOREO (PRECIOS ESPECIALES) ==================== -->
+    <section id="mayoreo" class="py-20 sm:py-24 bg-navy-800 text-white relative overflow-hidden">
+        <!-- Detalles decorativos de fondo -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#d4af37 1px, transparent 1px); background-size: 28px 28px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Marco Dorado Central (Fiel a la identidad de la tarjeta de presentación) -->
+            <div class="reveal relative max-w-5xl mx-auto border-2 border-gold-500 rounded-3xl bg-navy-900/75 backdrop-blur-md p-6 sm:p-10 lg:p-12 shadow-2xl mt-6">
+                
+                <!-- Etiqueta flotante superior "SOLO MAYOREO" -->
+                <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-max max-w-[90%]">
+                    <div class="bg-white border-2 border-gold-500 px-8 sm:px-12 py-2.5 rounded-2xl shadow-gold">
+                        <span class="font-heading font-black text-xl sm:text-2xl lg:text-3xl text-gold-600 tracking-wider uppercase">
+                            SOLO MAYOREO
+                        </span>
+                    </div>
+                </div>
+
+                <div class="text-center mt-6 mb-10">
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-white mb-3">
+                        Precios Especiales de Fábrica y Distribución para:
+                    </h2>
+                    <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
+                        En <strong class="text-gold-400">JuniorPlas</strong> nos especializamos exclusivamente en ventas por volumen, garantizando rentabilidad, disponibilidad inmediata y logística a nivel nacional.
+                    </p>
+                </div>
+
+                <!-- 5 Sectores Clave -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+                    
+                    <!-- 1. Constructoras -->
+                    <div class="bg-navy-800/90 border border-gold-500/30 hover:border-gold-400 rounded-2xl p-5 flex items-start gap-4 transition-all hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0 text-gold-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-white">Constructoras</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Suministro programado por etapas de obra para desarrollos habitacionales y comerciales.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Ferreterías -->
+                    <div class="bg-navy-800/90 border border-gold-500/30 hover:border-gold-400 rounded-2xl p-5 flex items-start gap-4 transition-all hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0 text-gold-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-white">Ferreterías</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Márgenes altamente competitivos para distribuidores y casas de materiales.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. A.C. (Asociaciones Civiles) -->
+                    <div class="bg-navy-800/90 border border-gold-500/30 hover:border-gold-400 rounded-2xl p-5 flex items-start gap-4 transition-all hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0 text-gold-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-white">A.C. (Asociaciones Civiles)</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Cotizaciones preferenciales y facturación para proyectos comunitarios y fundaciones.</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Programas Sociales -->
+                    <div class="bg-navy-800/90 border border-gold-500/30 hover:border-gold-400 rounded-2xl p-5 flex items-start gap-4 transition-all hover:-translate-y-1 sm:col-span-1 lg:col-span-1">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0 text-gold-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-white">Programas Sociales</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Abastecimiento masivo de tinacos y biodigestores para apoyo a vivienda y bienestar.</p>
+                        </div>
+                    </div>
+
+                    <!-- 5. Programas de Gobierno -->
+                    <div class="bg-navy-800/90 border border-gold-500/30 hover:border-gold-400 rounded-2xl p-5 flex items-start gap-4 transition-all hover:-translate-y-1 sm:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0 text-gold-400">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-white">Programas de Gobierno</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Atención a licitaciones, adjudicaciones municipales, estatales y federales con entregas puntuales en toda la República Mexicana.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Beneficios Comerciales -->
+                <div class="bg-navy-700/60 border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-center gap-4 text-center md:text-left">
+                        <div class="hidden sm:flex w-12 h-12 rounded-full bg-gold-500 text-navy-900 items-center justify-center shrink-0 font-heading font-black text-xl">
+                            %
+                        </div>
+                        <div>
+                            <h4 class="font-heading font-bold text-white text-base sm:text-lg">
+                                Ventas y Distribución Nacional Directa
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-300">
+                                Optimiza tu presupuesto con tarifas escalonadas por volumen y logística coordinada hasta tu almacén u obra.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#cotizar" class="w-full md:w-auto shrink-0 inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-heading font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-gold transition-transform hover:scale-105">
+                        <span>Solicitar Lista de Precios</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN 4: FORMULARIO DE COTIZACIÓN RÁPIDA ==================== -->
+    <section id="cotizar" class="py-20 sm:py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                
+                <!-- Columna Izquierda: Información de Contacto Directo -->
+                <div class="lg:col-span-5 reveal">
+                    <span class="text-gold-600 font-heading font-bold text-xs sm:text-sm uppercase tracking-widest">Atención Personalizada</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800 mt-2 mb-4">
+                        Cotiza tu Pedido al Mayoreo
+                    </h2>
+                    <div class="w-20 h-1.5 bg-gold-500 rounded-full mb-6"></div>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        Completa el formulario con los detalles de tu requerimiento y envía tu solicitud directamente a nuestro equipo comercial por WhatsApp o correo electrónico para recibir atención inmediata.
+                    </p>
+
+                    <!-- Tarjetas de contacto -->
+                    <div class="space-y-4">
+                        <!-- Teléfono / WhatsApp -->
+                        <a href="https://wa.me/527472559227" target="_blank" rel="noopener" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-200 hover:border-gold-500 shadow-sm transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center shrink-0 group-hover:bg-gold-500 group-hover:text-navy-900 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-heading font-bold text-slate-500 uppercase">Teléfono y WhatsApp</p>
+                                <p class="font-heading font-extrabold text-lg text-navy-800">747 255 9227</p>
+                            </div>
+                        </a>
+
+                        <!-- Correo Electrónico -->
+                        <a href="mailto:tinacosjuniorplas@gmail.com" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-200 hover:border-gold-500 shadow-sm transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center shrink-0 group-hover:bg-gold-500 group-hover:text-navy-900 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-heading font-bold text-slate-500 uppercase">Correo Electrónico</p>
+                                <p class="font-heading font-bold text-sm sm:text-base text-navy-800 truncate">tinacosjuniorplas@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <!-- Sitio Web Oficial -->
+                        <a href="https://www.tinacosjuniorplas.com" target="_blank" rel="noopener" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-200 hover:border-gold-500 shadow-sm transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center shrink-0 group-hover:bg-gold-500 group-hover:text-navy-900 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-heading font-bold text-slate-500 uppercase">Sitio Web Oficial</p>
+                                <p class="font-heading font-bold text-sm sm:text-base text-navy-800 truncate">www.tinacosjuniorplas.com</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Interactivo -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white rounded-3xl shadow-card border border-slate-200 p-6 sm:p-10">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-6">
+                            <div>
+                                <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-navy-800">Formulario de Cotización</h3>
+                                <p class="text-xs sm:text-sm text-slate-500">Respuesta rápida para pedidos de mayoreo</p>
+                            </div>
+                            <span class="bg-navy-800 text-gold-400 font-heading font-bold text-xs px-3 py-1.5 rounded-lg">
+                                Solo Mayoreo
+                            </span>
+                        </div>
+
+                        <form id="quoteForm" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Nombre / Empresa -->
+                                <div>
+                                    <label for="nombre" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Nombre o Razón Social *</label>
+                                    <input type="text" id="nombre" required placeholder="Ej. Constructora del Sur S.A." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm transition-all">
+                                </div>
+
+                                <!-- Perfil del Cliente -->
+                                <div>
+                                    <label for="perfil" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Perfil del Comprador *</label>
+                                    <select id="perfil" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm bg-white transition-all">
+                                        <option value="Constructora">Constructora</option>
+                                        <option value="Ferretería">Ferretería</option>
+                                        <option value="A.C. (Asociación Civil)">A.C. (Asociación Civil)</option>
+                                        <option value="Programa Social">Programa Social</option>
+                                        <option value="Programa de Gobierno">Programa de Gobierno</option>
+                                        <option value="Otro Comprador Mayorista">Otro Comprador Mayorista</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Producto de Interés -->
+                                <div>
+                                    <label for="producto" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Producto de Interés *</label>
+                                    <select id="producto" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm bg-white transition-all">
+                                        <option value="Tinacos Bicapa">Tinacos Bicapa (Diferentes capacidades)</option>
+                                        <option value="Tinacos Tricapa">Tinacos Tricapa (Diferentes capacidades)</option>
+                                        <option value="Tinacos Bicapa y Tricapa">Tinacos Bicapa y Tricapa</option>
+                                        <option value="Biodigestores">Biodigestores Autolimpiables</option>
+                                        <option value="Tinacos y Biodigestores">Combinado: Tinacos y Biodigestores</option>
+                                    </select>
+                                </div>
+
+                                <!-- Cantidad Aproximada -->
+                                <div>
+                                    <label for="cantidad" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Cantidad Aproximada (Piezas) *</label>
+                                    <input type="text" id="cantidad" required placeholder="Ej. 20 tinacos de 1100L / 10 biodigestores" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Teléfono de Contacto -->
+                                <div>
+                                    <label for="telefono" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="telefono" required placeholder="Ej. 747 123 4567" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm transition-all">
+                                </div>
+
+                                <!-- Ciudad / Estado de Entrega -->
+                                <div>
+                                    <label for="ciudad" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Ciudad y Estado de Entrega *</label>
+                                    <input type="text" id="ciudad" required placeholder="Ej. Chilpancingo, Guerrero" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm transition-all">
+                                </div>
+                            </div>
+
+                            <!-- Comentarios adicionales -->
+                            <div>
+                                <label for="notas" class="block text-xs font-heading font-bold text-navy-800 uppercase mb-1.5">Detalles Adicionales (Capacidades o plazos)</label>
+                                <textarea id="notas" rows="2" placeholder="Indique las capacidades requeridas o si requiere entrega inmediata..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm transition-all"></textarea>
+                            </div>
+
+                            <!-- Botones de Envío -->
+                            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-extrabold text-sm sm:text-base py-4 px-6 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                                    <!-- Icono WhatsApp -->
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                    </svg>
+                                    <span>Enviar Cotización por WhatsApp</span>
+                                </button>
+
+                                <button type="button" id="btnEmailQuote" class="inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-white font-heading font-bold text-sm py-4 px-5 rounded-xl transition-colors">
+                                    <svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                    </svg>
+                                    <span>Por Correo</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Mensaje de confirmación visual (sin usar alert) -->
+                        <div id="formFeedback" class="hidden mt-4 p-4 rounded-xl bg-navy-800 text-white border border-gold-500 text-sm flex items-center justify-between gap-3">
+                            <span id="formFeedbackText">Abriendo ventana de cotización con tus datos...</span>
+                            <button type="button" onclick="document.getElementById('formFeedback').classList.add('hidden')" class="text-gold-400 font-bold text-xs uppercase">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PIE DE PÁGINA (FOOTER) ==================== -->
+    <footer class="bg-navy-900 text-slate-300 border-t-4 border-gold-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Columna 1: Marca -->
+                <div>
+                    <div class="font-heading font-extrabold text-2xl tracking-tight mb-2">
+                        <span class="text-white">Junior</span><span class="text-gold-500">Plas</span>
+                    </div>
+                    <p class="text-xs font-heading font-bold text-gold-400 uppercase tracking-wider mb-4">
+                        Tinacos y Biodigestores
+                    </p>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                        Diferentes capacidades en Bicapa y Tricapa con <strong class="text-white">10 Años de Garantía</strong>. Ventas y Distribución Nacional exclusivamente al Mayoreo.
+                    </p>
+                    <span class="inline-block bg-navy-800 border border-gold-500/50 text-gold-400 font-heading font-bold text-xs px-3 py-1.5 rounded-lg">
+                        SOLO MAYOREO
+                    </span>
+                </div>
+
+                <!-- Columna 2: Productos -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Catálogo</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#productos" class="hover:text-gold-400 transition-colors">Tinacos Bicapa</a></li>
+                        <li><a href="#productos" class="hover:text-gold-400 transition-colors">Tinacos Tricapa</a></li>
+                        <li><a href="#productos" class="hover:text-gold-400 transition-colors">Biodigestores Autolimpiables</a></li>
+                        <li><a href="#productos" class="hover:text-gold-400 transition-colors">Garantía de 10 Años</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Sectores Mayoreo -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Precios Especiales</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li>• Constructoras</li>
+                        <li>• Ferreterías</li>
+                        <li>• A.C. (Asociaciones Civiles)</li>
+                        <li>• Programas Sociales</li>
+                        <li>• Programas de Gobierno</li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto Oficial -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Contacto Oficial</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-gold-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            <a href="tel:7472559227" class="hover:text-gold-400 transition-colors font-semibold text-white">747 255 9227</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-gold-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <a href="mailto:tinacosjuniorplas@gmail.com" class="hover:text-gold-400 transition-colors break-all">tinacosjuniorplas@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-gold-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                            </svg>
+                            <a href="https://www.tinacosjuniorplas.com" target="_blank" rel="noopener" class="hover:text-gold-400 transition-colors">www.tinacosjuniorplas.com</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-gold-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span>Ventas y Distribución Nacional</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Barra Inferior Copyright -->
+            <div class="border-t border-navy-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; <span id="currentYear"></span> JuniorPlas - Tinacos y Biodigestores. Todos los derechos reservados.</p>
+                <p class="text-gold-400 font-semibold">www.tinacosjuniorplas.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+    <a href="https://wa.me/527472559227?text=Hola%20JuniorPlas,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20precios%20de%20Mayoreo." 
+       target="_blank" 
+       rel="noopener"
+       aria-label="Contactar por WhatsApp al 747 255 9227"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm px-4 py-3.5 rounded-full shadow-2xl transition-all transform hover:scale-105 group">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span class="hidden sm:inline">Cotizar: 747 255 9227</span>
+    </a>
+
+    <!-- ==================== JAVASCRIPT INTERACTIVO ==================== -->
+    <script>
+        // 1. Año dinámico en footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // 2. Menú móvil desplegable
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // 3. Preseleccionar producto desde las tarjetas
+        function seleccionarProducto(nombreProducto) {
+            const selectProducto = document.getElementById('producto');
+            if (selectProducto) {
+                selectProducto.value = nombreProducto;
+            }
+        }
+
+        // 4. Animaciones suaves al hacer scroll (IntersectionObserver)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 5. Lógica del Formulario de Cotización (WhatsApp y Correo)
+        const quoteForm = document.getElementById('quoteForm');
+        const btnEmailQuote = document.getElementById('btnEmailQuote');
+        const formFeedback = document.getElementById('formFeedback');
+        const formFeedbackText = document.getElementById('formFeedbackText');
+
+        function construirMensajeCotizacion() {
+            const nombre = document.getElementById('nombre').value.trim();
+            const perfil = document.getElementById('perfil').value;
+            const producto = document.getElementById('producto').value;
+            const cantidad = document.getElementById('cantidad').value.trim();
+            const telefono = document.getElementById('telefono').value.trim();
+            const ciudad = document.getElementById('ciudad').value.trim();
+            const notas = document.getElementById('notas').value.trim();
+
+            return {
+                nombre, perfil, producto, cantidad, telefono, ciudad, notas,
+                texto: `Hola *JuniorPlas*, solicito una cotización de *SOLO MAYOREO*:\n\n` +
+                       `• *Cliente / Empresa:* ${nombre}\n` +
+                       `• *Perfil:* ${perfil}\n` +
+                       `• *Producto:* ${producto}\n` +
+                       `• *Cantidad aproximada:* ${cantidad}\n` +
+                       `• *Teléfono:* ${telefono}\n` +
+                       `• *Ciudad/Estado:* ${ciudad}\n` +
+                       (notas ? `• *Detalles:* ${notas}\n` : '') +
+                       `\nEnviado desde www.tinacosjuniorplas.com`
+            };
+        }
+
+        // Envío por WhatsApp al 747 255 9227
+        quoteForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const datos = construirMensajeCotizacion();
+            const urlWhatsApp = `https://wa.me/527472559227?text=${encodeURIComponent(datos.texto)}`;
+            
+            formFeedbackText.textContent = '¡Listo! Redirigiendo a WhatsApp (747 255 9227) con tu cotización...';
+            formFeedback.classList.remove('hidden');
+            
+            window.open(urlWhatsApp, '_blank', 'noopener');
+        });
+
+        // Envío alternativo por Correo Electrónico
+        btnEmailQuote.addEventListener('click', function() {
+            if (!quoteForm.checkValidity()) {
+                quoteForm.reportValidity();
+                return;
+            }
+            const datos = construirMensajeCotizacion();
+            const asunto = `Cotización Mayoreo - ${datos.perfil} - ${datos.nombre}`;
+            const cuerpoLimpio = datos.texto.replace(/\*/g, '');
+            const mailtoUrl = `mailto:tinacosjuniorplas@gmail.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpoLimpio)}`;
+            
+            formFeedbackText.textContent = 'Abriendo tu cliente de correo para enviar a tinacosjuniorplas@gmail.com...';
+            formFeedback.classList.remove('hidden');
+            
+            window.location.href = mailtoUrl;
+        });
+    </script>
+</body>
+</html>
